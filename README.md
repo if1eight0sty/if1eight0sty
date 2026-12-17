@@ -105,11 +105,14 @@ roshan@if1eight0sty ~ $ tree --sitemap -L 2 --web-links ./roshan-portfolio
   <img alt="contribution snake" src="https://raw.githubusercontent.com/if1eight0sty/if1eight0sty/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
+<!-- 
+
 ---
 
 <img width="100%" src="https://ghchart.rshah.org/98cbff/if1eight0sty" alt="contribution chart" />
 
 ---
+ -->
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=if1eight0sty&theme=github_dark" alt="GitHub stats" />
 
