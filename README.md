@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&center=true&vCenter=true&width=720&height=90&color=98CBFF&background=131313&lines=Roshan+Aryan+Majhi;Software+Engineer+%40+Pexus+Tech;React+%C2%B7+TanStack+%C2%B7+Nuxt+%C2%B7+Laravel;Kathmandu%2C+Nepal+%E2%80%94+UTC%2B5%3A45" alt="Roshan Aryan Majhi" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&center=true&vCenter=true&width=720&height=90&color=98CBFF&background=131313&lines=Roshan+Aryan+Majhi;Software+Engineer+%40+Pexus+Tech;React+%C2%B7+Nuxt+%C2%B7+Node+%C2%B7+Laravel;Kathmandu%2C+Nepal+%E2%80%94+UTC%2B5%3A45" alt="Roshan Aryan Majhi" />
 
 </div>
 
